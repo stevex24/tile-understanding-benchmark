@@ -1,0 +1,6 @@
+day,experiment,classification_accuracy,macro_f1,micro_f1,relationship_accuracy,overall_accuracy
+5,chatgpt,1.0,1.0,1.0,1.0,1.0
+5,gemini,1.0,1.0,1.0,1.0,1.0
+6,atlas_only,1.0,1.0,1.0,1.0,1.0
+6,atlas_plus_example,1.0,1.0,1.0,1.0,1.0
+6,text_only,0.9666666666666667,0.9591836734693878,0.9666666666666667,1.0,0.98
